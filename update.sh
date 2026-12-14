@@ -7,6 +7,7 @@ fi
 
 target=$1
 local_config_path=./home/.config
+local_home_path=./home
 
 if [[ $target == "nvim" ]]; then
     echo "Removing nvim folder..."
@@ -24,7 +25,7 @@ if [[ $target == "zsh" ]]; then
     rm $local_config_path/.zshrc
 
     echo "Updating zsh..."
-    cp $HOME/.zshrc $local_config_path
+    cp $HOME/.zshrc $local_home_path
 
     echo "Done!"
     exit 1
